@@ -15,3 +15,7 @@ results_chart.png
 
 # Personal report (contains student names) - keep out of the public repo
 FINAL_REPORT.md
+FINAL_REPORT.docx
+
+# Local helper that regenerates the personal Word report
+_write_report_docx.py

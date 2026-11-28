@@ -4,6 +4,19 @@ An interactive **constraint-satisfaction** demo built for ICT 309 — *Fundament
 It turns your weekly tasks into a conflict-free study timetable and compares two classic
 AI search strategies — **greedy search** and **backtracking** — right in the browser.
 
+## 🚀 Live demo
+
+The app is live — open it from any device, no install needed:
+
+```
+https://smart-timetable-maker.streamlit.app/
+```
+
+Deployed via **Streamlit Community Cloud** from the public GitHub repo:
+[`bun-tha/smart-timetable-maker`](https://github.com/bun-tha/smart-timetable-maker).
+Note: on the free tier the app **sleeps** when unused and wakes on the first visit
+(takes a few seconds).
+
 ## ✨ Features
 
 - **Rule-driven timetable** — set the max hours per day, the max hours of one task per day,
