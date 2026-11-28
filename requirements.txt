@@ -1,0 +1,4 @@
+streamlit
+pandas
+matplotlib   # only needed for make_results_chart.py
+pytest       # optional, for running test_scheduler.py

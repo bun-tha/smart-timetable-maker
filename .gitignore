@@ -1,0 +1,17 @@
+# Python bytecode / caches
+__pycache__/
+*.pyc
+
+# Generated "backup/slides" artifacts (not needed on the server)
+results.csv
+results_chart.png
+
+# Logs / editor cruft
+*.log
+.vscode/
+
+# Streamlit secrets (do not commit real credentials)
+.streamlit/secrets.toml
+
+# Personal report (contains student names) - keep out of the public repo
+FINAL_REPORT.md
